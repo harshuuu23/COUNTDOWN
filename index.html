@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#650D26" />
+  <title>A Little Countdown for My Pookie ♡</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23650D26'/%3E%3Cpath d='M32 49s-16-10.4-16-21.6C16 20.5 21.4 16 27 16c3.3 0 5 1.8 5 1.8S33.7 16 37 16c5.6 0 11 4.5 11 11.4C48 38.6 32 49 32 49z' fill='%2387CEEB'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Devanagari:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="ambient-sky" class="ambient-sky" aria-hidden="true"></canvas>
+
+  <main id="top">
+    <!-- SECTION 1: HERO COUNTDOWN -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-glow hero-glow--burgundy" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--sky" aria-hidden="true"></div>
+
+      <div class="hero-stars" aria-hidden="true">
+        <span class="star star--1">✦</span>
+        <span class="star star--2">✧</span>
+        <span class="star star--3">✦</span>
+        <span class="star star--4">✧</span>
+        <span class="star star--5">✦</span>
+        <span class="star star--6">♡</span>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">24 December 2026 &bull; 12:00 AM IST</p>
+
+        <h1 id="hero-heading" class="hero-title">
+          A Little Countdown for My Pookie <span class="title-heart" aria-hidden="true">♡</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Every passing day brings us a little closer to your special day.
+        </p>
+
+        <div class="countdown-stage">
+          <div class="countdown-aura" aria-hidden="true"></div>
+          <div
+            id="main-countdown"
+            class="countdown-grid"
+            role="timer"
+            aria-label="Countdown to 24 December 2026, 12:00 AM IST"
+          >
+            <div class="countdown-unit">
+              <span id="cd-days" class="countdown-value">00</span>
+              <span class="countdown-label">DAYS</span>
+            </div>
+            <span class="countdown-colon" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span id="cd-hours" class="countdown-value">00</span>
+              <span class="countdown-label">HOURS</span>
+            </div>
+            <span class="countdown-colon" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span id="cd-minutes" class="countdown-value">00</span>
+              <span class="countdown-label">MINUTES</span>
+            </div>
+            <span class="countdown-colon" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span id="cd-seconds" class="countdown-value">00</span>
+              <span class="countdown-label">SECONDS</span>
+            </div>
+          </div>
+          <p id="birthday-arrived-note" class="birthday-arrived-note" hidden>
+            It's 24 December! Happy Birthday, Pookie! ♡
+          </p>
+        </div>
+
+        <p class="hero-caption">
+          Counting every little moment until your day. ♡
+        </p>
+
+        <button
+          id="scroll-to-letters-btn"
+          type="button"
+          class="cta-button"
+          aria-controls="letters-section"
+        >
+          <svg
+            class="cta-icon"
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M3.5 7.5A2.5 2.5 0 0 1 6 5h12a2.5 2.5 0 0 1 2.5 2.5v9A2.5 2.5 0 0 1 18 19H6a2.5 2.5 0 0 1-2.5-2.5v-9Z"
+              stroke="currentColor"
+              stroke-width="1.7"
+            />
+            <path
+              d="m4.5 7 6.32 4.86a1.95 1.95 0 0 0 2.36 0L19.5 7"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+            />
+            <path
+              d="M12 14.8s-2.2-1.45-2.2-2.9a1.25 1.25 0 0 1 2.2-.8 1.25 1.25 0 0 1 2.2.8c0 1.45-2.2 2.9-2.2 2.9Z"
+              fill="currentColor"
+            />
+          </svg>
+          <span>SOME DAILY LETTERS FOR THE POOKIE</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION 2: DAILY LETTER COLLECTION -->
+    <section
+      id="letters-section"
+      class="letters-section"
+      aria-labelledby="letters-heading"
+    >
+      <div class="section-inner">
+        <header class="section-header reveal-on-scroll">
+          <div class="section-ornament" aria-hidden="true">
+            <span class="ornament-line"></span>
+            <span class="ornament-star">✦</span>
+            <span class="ornament-line"></span>
+          </div>
+          <h2 id="letters-heading" class="section-title">
+            11 Little Letters, Just For You ♡
+          </h2>
+          <p class="section-subtitle">
+            One little message every day. A little more love with every opening.
+          </p>
+          <div class="collection-meta">
+            <span id="unlocked-counter" class="meta-pill">
+              0 of 11 letters unlocked
+            </span>
+            <span id="ist-clock-pill" class="meta-pill meta-pill--sky">
+              IST Clock: --
+            </span>
+          </div>
+        </header>
+
+        <div
+          id="letters-grid"
+          class="letters-grid"
+          aria-label="Collection of 11 daily love letters"
+        >
+          <!-- Envelope cards rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FINAL GIFT MESSAGE -->
+    <section
+      id="final-gift-section"
+      class="final-gift-section"
+      aria-labelledby="final-gift-heading"
+    >
+      <div class="final-sky-particles" aria-hidden="true">
+        <span class="f-star f-star--1">✦</span>
+        <span class="f-star f-star--2">✧</span>
+        <span class="f-star f-star--3">✦</span>
+        <span class="f-star f-star--4">✧</span>
+        <span class="f-star f-star--5">✦</span>
+        <span class="f-star f-star--6">✧</span>
+      </div>
+
+      <div class="final-gift-card reveal-on-scroll">
+        <button
+          id="gift-box-trigger"
+          type="button"
+          class="gift-box-wrap"
+          aria-label="Glowing gift box waiting for your birthday"
+        >
+          <span class="gift-aura" aria-hidden="true"></span>
+          <svg
+            class="gift-svg"
+            viewBox="0 0 120 120"
+            width="112"
+            height="112"
+            fill="none"
+            aria-hidden="true"
+          >
+            <!-- Soft star sparkles -->
+            <path d="M22 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#B9E5F5" opacity="0.85" />
+            <path d="M98 24l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6 1.6-4Z" fill="#D8B9A2" opacity="0.9" />
+            <circle cx="96" cy="84" r="2.2" fill="#87CEEB" opacity="0.75" />
+            <circle cx="24" cy="82" r="1.8" fill="#D9A0AF" opacity="0.75" />
+
+            <!-- Gift body -->
+            <rect x="26" y="52" width="68" height="46" rx="8" fill="url(#giftBodyGrad)" stroke="#D8B9A2" stroke-width="1.6" />
+            <!-- Vertical ribbon -->
+            <rect x="54" y="52" width="12" height="46" fill="url(#ribbonGrad)" />
+            <!-- Lid -->
+            <rect x="21" y="39" width="78" height="16" rx="6" fill="url(#giftLidGrad)" stroke="#D8B9A2" stroke-width="1.6" />
+            <rect x="54" y="39" width="12" height="16" fill="url(#ribbonGrad)" />
+            <!-- Bow -->
+            <path
+              d="M60 39c-7-12-20-12-21-4.5C38 41 51 41 60 39Zm0 0c7-12 20-12 21-4.5C82 41 69 41 60 39Z"
+              fill="#87CEEB"
+              fill-opacity="0.28"
+              stroke="#B9E5F5"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+            />
+            <circle cx="60" cy="38.5" r="4.5" fill="#D8B9A2" stroke="#FFF7F5" stroke-width="1.2" />
+
+            <defs>
+              <linearGradient id="giftBodyGrad" x1="26" y1="52" x2="94" y2="98" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#800F35" />
+                <stop offset="1" stop-color="#4A081D" />
+              </linearGradient>
+              <linearGradient id="giftLidGrad" x1="21" y1="39" x2="99" y2="55" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#A30F3C" />
+                <stop offset="1" stop-color="#650D26" />
+              </linearGradient>
+              <linearGradient id="ribbonGrad" x1="54" y1="39" x2="66" y2="98" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#DDF3FC" />
+                <stop offset="0.5" stop-color="#87CEEB" />
+                <stop offset="1" stop-color="#D8B9A2" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </button>
+
+        <p id="gift-whisper" class="gift-whisper" aria-live="polite"></p>
+
+        <h2 id="final-gift-heading" class="final-gift-title">
+          The final gift is waiting for you. ♡
+        </h2>
+
+        <p class="final-gift-message">
+          And Pookie, I hope you know that these little letters were never just about counting down the days. I wanted to make every single day before your birthday feel a little more special. Every envelope carries a small piece of my love, every message is something I wanted you to read, and every passing day brings us closer to a moment I've been waiting to make special for you. So take your time, enjoy every little surprise, and keep that beautiful smile ready… because there's still one more thing waiting for you. ♡
+        </p>
+
+        <div class="final-glowing-heart" aria-hidden="true">♡</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 4: FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-stars" aria-hidden="true">✦ &nbsp; ♡ &nbsp; ✦</div>
+    <p class="footer-line">
+      Made with a little code, countless thoughts, and a whole lot of love. ♡
+    </p>
+    <p class="footer-signoff">Forever your Toto.</p>
+  </footer>
+
+  <!-- LOCKED LETTER FEEDBACK TOAST -->
+  <div
+    id="locked-toast"
+    class="locked-toast"
+    role="status"
+    aria-live="polite"
+    hidden
+  ></div>
+
+  <!-- LETTER OPENING & READING MODAL -->
+  <div
+    id="letter-modal"
+    class="letter-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-letter-title"
+    hidden
+  >
+    <div class="modal-backdrop" data-close-modal="true"></div>
+
+    <div class="modal-stage">
+      <!-- Animated Envelope Sequence -->
+      <div id="modal-envelope-stage" class="modal-envelope-stage" aria-hidden="true">
+        <div id="opening-envelope" class="opening-envelope">
+          <div class="oe-back"></div>
+          <div class="oe-letter-preview">
+            <span class="oe-preview-line oe-preview-line--short"></span>
+            <span class="oe-preview-line"></span>
+            <span class="oe-preview-line"></span>
+            <span class="oe-preview-heart">♡</span>
+          </div>
+          <div class="oe-pocket-left"></div>
+          <div class="oe-pocket-right"></div>
+          <div class="oe-pocket-bottom"></div>
+          <div class="oe-flap">
+            <div class="oe-flap-inner"></div>
+          </div>
+          <div class="oe-seal">
+            <span class="oe-seal-heart">♥</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unfolded Readable Letter Note -->
+      <article id="letter-paper" class="letter-paper" tabindex="-1">
+        <button
+          id="modal-close-btn"
+          type="button"
+          class="modal-close-btn"
+          aria-label="Close letter and return to collection"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+
+        <div class="paper-border-frame">
+          <header class="paper-header">
+            <div class="paper-ornaments" aria-hidden="true">
+              <span>✦</span>
+              <span class="paper-ornament-heart">♡</span>
+              <span>✦</span>
+            </div>
+            <p id="modal-letter-date" class="paper-date"></p>
+            <h2 id="modal-letter-title" class="paper-title"></h2>
+          </header>
+
+          <div class="paper-divider" aria-hidden="true"></div>
+
+          <div id="modal-letter-body" class="paper-body">
+            <!-- Greeting & exact paragraphs injected only when unlocked -->
+          </div>
+
+          <footer class="paper-footer">
+            <p id="modal-letter-signoff" class="paper-signoff"></p>
+            <button
+              id="modal-back-btn"
+              type="button"
+              class="paper-back-btn"
+            >
+              Back to Letters ♡
+            </button>
+          </footer>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <script src="letters.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
