@@ -96,7 +96,7 @@ window.POOKIE_COUNTDOWN_CONFIG = Object.freeze({
     {
       id: 4,
       dateLabel: "16 December 2026",
-      shortDate: "16 Dec",
+      shortDate: "15 Dec",
       unlockIso: "2026-12-16T00:00:00+05:30",
       theme: "sky",
       title: "Mere sapno wali girl!",
