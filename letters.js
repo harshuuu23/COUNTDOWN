@@ -64,7 +64,7 @@ window.POOKIE_COUNTDOWN_CONFIG = Object.freeze({
     },
     {
       id: 3,
-      dateLabel: "15 December 2026",
+      dateLabel: "11 December 2026",
       shortDate: "15 Dec",
       unlockIso: "2026-12-15T00:00:00+05:30",
       theme: "burgundy",
